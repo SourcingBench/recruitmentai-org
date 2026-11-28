@@ -2103,5 +2103,56 @@
         "label": "AI job applications"
       }
     ]
+  },
+  {
+    "slug": "ai-talent-marketplace",
+    "title": "AI talent marketplaces: how internal mobility software matches employees to roles, gigs and mentors",
+    "seoTitle": "AI Talent Marketplace Explained: How Internal Mobility AI Works",
+    "description": "What an AI talent marketplace is, how it infers employee skills and matches people to internal roles, gigs and mentors, which vendors sell it in 2026 and where it fails.",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "minutes": 6,
+    "short": "An AI talent marketplace matches current employees to internal roles, projects and mentors by inferred skills.",
+    "body": "<p>An AI talent marketplace is software that matches a company's own employees to open roles, short projects, mentors and learning, based on the skills the system thinks each person has. It is an internal market for work. The AI part is the skills inference and matching; the marketplace part is that employees can browse and raise their hand, and managers can post opportunities without going through a full requisition.</p><p>The term also gets used for external freelance platforms, but in HR technology it almost always means internal mobility. This explainer covers how these systems work, what they change for recruiters, and where they go wrong.</p><h2>How the matching works</h2><p>Everything rests on a skills profile for each employee. Vendors build it from job history, the HRIS record, resumes, project assignments, learning records and what employees add themselves. A model then infers adjacent skills, so someone who has run vendor contracts may be suggested for a procurement gig even if procurement is not in their title.</p><p>Opportunities get the same treatment. A posted role or project is parsed into required skills, and the system ranks employees by fit. <a href='https://www.phenom.com/products/talent-marketplace'>Phenom's talent marketplace</a>, for example, describes matching employees to roles, gigs, mentors and learning by skills, and flags internal applicants inside the same pipeline recruiters already use. <a href='https://fuel50.com/products/talent-marketplace'>Fuel50</a> pitches skills intelligence covering mobility, development, gigs and succession, and says its people scientists validate the skills framework.</p><h2>Where vendors sit</h2><p>Three groups sell this. Suites and recruiting platforms, such as Phenom and <a href='https://eightfold.ai/products/talent-management/'>Eightfold's talent management product</a>, add a marketplace next to external recruiting so one skills model serves both. Specialists such as Fuel50 focus on careers and mobility. And the category is moving: the domain of Gloat, one of the best known marketplace vendors, now redirects to <a href='https://synq.ai/'>Synq</a>, which tells visitors Gloat is now Synq and describes itself as AI native HCM. When you evaluate a vendor, ask what its product roadmap looks like after any rebrand or merger.</p><h2>What changes for recruiters</h2><p>The visible change is that internal candidates show up earlier. Instead of an employee finding a posting by chance, the system surfaces them when the requisition opens, and recruiters can screen them alongside outside applicants. Some companies set a window where internal people see a role first.</p><p>The quieter change is in gigs. Short projects staffed through the marketplace can cover work that used to need a contractor or a new hire, which means fewer requisitions for some teams. Recruiters who understand <a href='/explainers/skills-based-hiring-and-ai/'>skills based hiring</a> are better placed to write opportunity posts that the matching engine reads well.</p><h2>Where it goes wrong</h2><ul><li><b>Thin profiles.</b> If employees never update their skills, matching leans on job titles and misses the people it was meant to find.</li><li><b>Manager hoarding.</b> Strong performers get matched to roles and their managers block the move. Policy has to back the software.</li><li><b>Bias in inferred skills.</b> Models trained on past moves can repeat past patterns of who got promoted. Our explainer on <a href='/explainers/ai-bias-in-hiring/'>AI bias in hiring</a> covers how to test for this.</li><li><b>Privacy.</b> Employees should know what data builds their profile and whether managers can see who browsed other teams.</li></ul><h2>Questions to ask before buying</h2><p>Ask how the skills taxonomy is maintained and who can edit it, what share of employees at current customers have an active profile, how internal applicants are tracked in your ATS, and what reporting shows mobility by gender, race and age group. Ask for a pilot in one business unit with a baseline of internal fill rate before launch. For wider context, see <a href='/explainers/ai-in-hr/'>AI in HR</a> and <a href='/explainers/agentic-ai-in-hr/'>agentic AI in HR</a>.</p>",
+    "faq": [
+      {
+        "q": "What is an AI talent marketplace?",
+        "a": "Internal mobility software that builds a skills profile for each employee and uses AI to match them to open roles, short projects, mentors and learning inside the company."
+      },
+      {
+        "q": "Is a talent marketplace the same as a freelance marketplace?",
+        "a": "Not in HR technology. A talent marketplace usually means an internal market for employees, while freelance marketplaces connect companies with outside contractors."
+      },
+      {
+        "q": "Which vendors sell AI talent marketplaces?",
+        "a": "Examples include Phenom, Fuel50 and Eightfold. Gloat, a long standing vendor, now redirects to Synq."
+      },
+      {
+        "q": "Does a talent marketplace replace recruiters?",
+        "a": "No. It surfaces internal candidates earlier, but recruiters still screen, advise managers and run external searches when no internal match fits."
+      },
+      {
+        "q": "How do you measure whether it works?",
+        "a": "Track internal fill rate, time to fill for internal moves, gig participation and retention of people who moved, compared with a baseline before launch."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/skills-based-hiring-and-ai/",
+        "label": "Skills based hiring and AI"
+      },
+      {
+        "href": "/explainers/ai-in-hr/",
+        "label": "AI in HR"
+      },
+      {
+        "href": "/explainers/agentic-ai-in-hr/",
+        "label": "Agentic AI in HR"
+      },
+      {
+        "href": "/explainers/ai-bias-in-hiring/",
+        "label": "AI bias in hiring"
+      }
+    ]
   }
 ]

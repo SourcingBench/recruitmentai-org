@@ -508,6 +508,16 @@
  "status": "published",
  "slug": "ai-resume-builders",
  "date": "2026-11-28"
+},
+{
+ "id": "rai-054",
+ "family": "ai-explainer",
+ "keyword": "ai talent marketplace",
+ "volume": 30,
+ "noon_target": null,
+ "status": "published",
+ "slug": "ai-talent-marketplace",
+ "date": "2026-11-28"
 }
 ]
 }
