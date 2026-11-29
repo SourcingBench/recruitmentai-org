@@ -528,6 +528,16 @@
  "status": "published",
  "slug": "ai-career-coach",
  "date": "2026-11-29"
+},
+{
+   "id": "rai-056",
+   "family": "ai-explainer",
+   "keyword": "ai performance review",
+   "volume": 170,
+   "noon_target": null,
+   "status": "published",
+   "slug": "ai-performance-review",
+   "date": "2026-11-29"
 }
 ]
 }

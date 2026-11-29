@@ -2201,5 +2201,52 @@
         "label": "AI interview assistants"
       }
     ]
+  },
+  {
+    "slug": "ai-performance-review",
+    "title": "AI performance reviews explained: what the tools draft, where bias creeps in and which laws apply",
+    "seoTitle": "AI Performance Review Explained: Tools, Risks and Rules",
+    "description": "How AI performance review features summarize feedback, draft ratings and suggest goals, what Lattice, 15Five, Culture Amp and Betterworks actually ship, the bias risks, and how the EU AI Act and NYC Local Law 144 treat them.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "minutes": 6,
+    "short": "An AI performance review uses a language model to gather an employee's feedback, goals and check ins into a draft review that a manager edits and signs.",
+    "body": "<p>A manager with nine direct reports and a review deadline on Friday faces roughly forty pages of peer feedback, goal updates and 1:1 notes. AI performance review features exist to compress that pile. They read what the system already holds about each person and produce a draft: a summary of strengths, themes from peer comments, progress against goals and sometimes a suggested rating. The manager edits, calibrates and submits.</p><h2>What the products actually do</h2><p>The features cluster into four jobs. <strong>Summarizing</strong>: <a href='https://www.betterworks.com/'>Betterworks</a> says it generates AI summaries from 1:1s, feedback and check ins and builds reviews from ongoing performance signals. <strong>Writing help</strong>: <a href='https://www.cultureamp.com/platform/plans-and-pricing'>Culture Amp</a> describes its AI Coach as a built in partner for writing better reviews. <strong>Review assembly</strong>: <a href='https://www.15five.com/pricing'>15Five</a> lists AI assisted performance reviews in its Perform product. <strong>HR analysis</strong>: <a href='https://lattice.com/pricing'>Lattice</a> sells an AI agent for HR alongside its performance product.</p><table><thead><tr><th>Task</th><th>Reasonable for AI</th><th>Keep with a person</th></tr></thead><tbody><tr><td>Collecting feedback and goal data</td><td>Yes</td><td>Check nothing important is missing</td></tr><tr><td>Summarizing peer comments</td><td>Yes, with quotes linked</td><td>Read the source comments</td></tr><tr><td>Drafting narrative</td><td>As a first draft</td><td>Rewrite in the manager's voice</td></tr><tr><td>Suggesting a rating</td><td>Risky</td><td>Decide and justify the rating</td></tr><tr><td>Promotion or exit decisions</td><td>No</td><td>Always</td></tr></tbody></table><h2>Where it goes wrong</h2><p>A summary is only as fair as its inputs. Employees who work remotely, write less in chat or sit outside a manager's daily view generate fewer signals, so a model drafting from activity data can understate their work. Peer comments also carry gendered language patterns that a summarizer may amplify rather than flag. A second failure is false precision: a fluent paragraph reads like a judgment even when it is a guess built from three comments. Ask vendors to show which source items each sentence of a draft came from.</p><p>The same issues show up in hiring tools, and our explainer on <a href='/explainers/ai-bias-in-hiring/'>AI bias in hiring</a> covers how adverse impact testing works.</p><h2>The legal picture</h2><p>The EU AI Act puts AI systems used to evaluate the performance and behavior of workers, or to make promotion and termination decisions, in its high risk category, with duties around human oversight, logging and transparency. Our <a href='/explainers/eu-ai-act-and-recruitment/'>EU AI Act explainer</a> walks through the obligations.</p><p>In New York City, Local Law 144 bars employers from using an automated employment decision tool unless it had a bias audit within the past year, and the city's definition of employment decision covers promotion as well as hiring. A tool that scores employees for promotion can fall inside it; see our guide to <a href='/explainers/nyc-local-law-144-bias-audits/'>Local Law 144 bias audits</a>. Colorado's AI Act also treats employment as a consequential decision, covered in our <a href='/explainers/colorado-ai-act-and-hiring/'>Colorado explainer</a>.</p><h2>A sensible rollout</h2><p>Turn on summarization first and leave rating suggestions off. Tell employees which data the model reads. Require managers to cite one concrete example per rating that they wrote themselves. After the first cycle, compare rating distributions by team, location and demographic group against the prior manual cycle. If gaps widen, find out why before the next cycle.</p>",
+    "faq": [
+      {
+        "q": "Can AI write my performance review?",
+        "a": "It can draft one from feedback and goal data already in your HR system. The manager should still rewrite it, confirm the facts and own the rating."
+      },
+      {
+        "q": "Is it legal to use AI in performance reviews?",
+        "a": "Generally yes, with conditions. The EU AI Act treats worker evaluation as high risk, and NYC Local Law 144 requires a bias audit when an automated tool substantially assists promotion decisions."
+      },
+      {
+        "q": "Which performance tools include AI review features?",
+        "a": "Lattice, 15Five, Culture Amp and Betterworks all describe AI features for reviews, summaries or coaching on their own product and pricing pages."
+      },
+      {
+        "q": "Should employees be told AI was used?",
+        "a": "Yes. Disclosure builds trust and is required in some jurisdictions. Explain which data the system reads and who makes the final call."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/ai-in-hr/",
+        "label": "AI in HR"
+      },
+      {
+        "href": "/explainers/agentic-ai-in-hr/",
+        "label": "Agentic AI in HR"
+      },
+      {
+        "href": "/explainers/ai-bias-in-hiring/",
+        "label": "AI bias in hiring"
+      },
+      {
+        "href": "/explainers/eu-ai-act-and-recruitment/",
+        "label": "EU AI Act and recruitment"
+      }
+    ]
   }
 ]
