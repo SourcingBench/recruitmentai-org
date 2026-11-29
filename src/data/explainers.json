@@ -2154,5 +2154,52 @@
         "label": "AI bias in hiring"
       }
     ]
+  },
+  {
+    "slug": "ai-career-coach",
+    "title": "AI career coaches explained: what they do, how they work and what recruiters notice",
+    "seoTitle": "AI Career Coach Explained: What It Does and Where It Falls Short",
+    "description": "How AI career coaches suggest roles, tailor resumes and run mock interviews, which products lead in 2026, where live interview copilots cross a line, and what recruiters see.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "minutes": 7,
+    "short": "An AI career coach uses a language model to suggest roles, tailor job materials and rehearse interviews.",
+    "body": "<p>Is an AI career coach a coach at all? Mostly it is a set of language model features wrapped around a job search: a chat assistant that suggests roles, rewrites a resume against a posting, drafts cover letters, runs mock interviews and tracks applications. Some products add a human coach on top. None of them knows your industry the way a good mentor does, but they are fast, available at midnight and often free to start.</p><p>This explainer covers what these tools do, how they work under the hood, where recruiters notice them, and the limits worth knowing before you trust one with a career decision.</p><h2>What an AI career coach actually does</h2><p>Most products bundle four jobs:</p><ul><li><b>Direction.</b> Suggesting roles or career paths from your history and interests. <a href='https://www.kickresume.com/en/'>Kickresume</a>, for example, offers a Career Map that proposes paths based on data, alongside its resume tools.</li><li><b>Materials.</b> Tailoring a resume and cover letter to a specific posting. <a href='https://www.tealhq.com/'>Teal</a> pitches AI resume tailoring that pulls keywords from job descriptions, with a free signup.</li><li><b>Practice.</b> Mock interviews with feedback on answers, pacing and filler words.</li><li><b>Organization.</b> Job trackers and reminders. <a href='https://www.careerflow.ai/'>Careerflow</a> calls itself a career copilot and combines a resume builder, job tracker, cover letters and LinkedIn profile suggestions.</li></ul><h2>How it works under the hood</h2><p>The core is a large language model given your resume, a target job and a set of instructions written by the vendor. When you ask what roles fit you, the model compares the skills it extracts from your history with common job requirements. When it rewrites a bullet, it is predicting text that matches the posting's language. Better products add structured data, such as job title taxonomies or salary ranges, so suggestions are grounded in something more than the model's general knowledge.</p><p>That design explains both the strength and the weakness. The tools are excellent at language: clearer bullets, stronger summaries, sharper answers. They are weaker at judgment that depends on facts they do not have, like which employers in your city are actually hiring or how a specific manager reads a career gap.</p><h2>Where the market is heading</h2><p>Vendors are splitting into two camps. Consumer products sell directly to job seekers. Others sell to institutions: Careerflow markets versions for university career centres, bootcamps, outplacement providers and human career coaches who want AI support for their clients. Some practice tools have left the job seeker market altogether; <a href='https://yoodli.ai/'>Yoodli</a> now positions itself around AI roleplays for sales training, onboarding and learning teams.</p><p>A third category sits uncomfortably close to coaching: live interview assistants. <a href='https://www.finalroundai.com/'>Final Round AI</a> describes an Interview Copilot that listens to a live interview and privately suggests answers in seconds. Practising with AI before an interview is coaching. Reading AI answers during one is something many employers treat as misrepresentation.</p><h2>What recruiters notice</h2><p>From the hiring side, heavy AI coaching shows up in patterns. Resumes start to echo the posting word for word. Cover letters share the same polished structure. Answers in first round interviews sound rehearsed but thin when the interviewer asks a follow up. None of this disqualifies a candidate, but it moves weight to the parts AI cannot fake: specific results, real examples and how someone thinks out loud.</p><p>The practical advice for job seekers: use an AI coach to draft and rehearse, then edit until every line is something you can defend with a story. For more on how screening software reads tailored resumes, see our explainer on <a href='/explainers/ats-resume-and-ai-screening/'>ATS and AI resume screening</a>.</p><h2>Limits and risks</h2><ul><li><b>Generic advice.</b> Career path suggestions often default to the most common next roles, not the best fit for you.</li><li><b>Invented details.</b> A model can add a skill or metric you never had. Check every rewrite.</li><li><b>Privacy.</b> You are uploading your full work history. Read the data policy, especially for free tools.</li><li><b>No accountability.</b> A human coach notices when you avoid a hard conversation. Software only answers what you ask.</li></ul><h2>When a human coach is still worth paying for</h2><p>Use AI for the volume work: tailoring materials, practice reps and keeping applications organized. Pay a person for a career change, a salary negotiation at a senior level, or a situation where you need someone to tell you something uncomfortable. Many job seekers now combine both, and several products are built for exactly that handoff.</p>",
+    "faq": [
+      {
+        "q": "Are AI career coaches free?",
+        "a": "Many start free. Teal and Careerflow both offer free signups, with paid tiers for heavier use. Check what the free plan limits before relying on it during a job search."
+      },
+      {
+        "q": "Can an AI career coach replace a human coach?",
+        "a": "For drafting and practice, it covers a lot. For career changes, negotiation and honest feedback on your blind spots, a human coach still does work the software cannot."
+      },
+      {
+        "q": "Is using AI in a live interview allowed?",
+        "a": "Practising with AI beforehand is normal. Reading AI generated answers during a live interview is usually against employer rules and can end a candidacy if detected."
+      },
+      {
+        "q": "Do recruiters reject AI written resumes?",
+        "a": "Not automatically. They reject resumes that are vague or inaccurate. Use AI for a draft, then add specific results you can explain in an interview."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/ai-job-search/",
+        "label": "AI job search"
+      },
+      {
+        "href": "/explainers/ai-resume-builders/",
+        "label": "AI resume builders"
+      },
+      {
+        "href": "/explainers/ai-interview-practice/",
+        "label": "AI interview practice"
+      },
+      {
+        "href": "/explainers/ai-interview-assistant/",
+        "label": "AI interview assistants"
+      }
+    ]
   }
 ]
