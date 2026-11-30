@@ -2299,5 +2299,60 @@
         "label": "AI in applicant tracking systems"
       }
     ]
+  },
+  {
+    "slug": "ai-in-learning-and-development",
+    "title": "AI in learning and development: what it builds, recommends and measures in corporate training",
+    "seoTitle": "AI in Learning and Development Explained",
+    "description": "A plain English explainer of AI in learning and development: AI course creation, skill based recommendations, practice role play, in the flow answers and skills reporting, with the evidence, the risks and a one quarter starting plan.",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "minutes": 6,
+    "short": "AI now drafts training content, suggests what each employee should learn and lets people rehearse skills, but proof that it improves job performance is still limited.",
+    "body": "<p>A new sales manager starts on Monday. By Tuesday the learning platform has suggested a short course on coaching, a practice conversation with an AI playing a frustrated customer, and a reading list built from what the company's top managers completed in their first quarter. Nobody in the training team built that path by hand. That is AI in learning and development as it looks in late 2026: software that writes content, recommends what each person should learn next, lets people rehearse skills, and tries to measure whether any of it changed how they work. This explainer covers each of those uses, the evidence behind them, and where training teams should keep a person in the loop.</p><h2>Why L&amp;D teams are turning to AI</h2><p>The pressure is skills. In LinkedIn's <a href='https://business.linkedin.com/learn/resources/workplace-learning-report'>2025 Workplace Learning Report</a>, 49 percent of learning and talent development professionals said their executives are concerned that employees lack the skills to carry out business strategy, and 88 percent of organizations said they were concerned about retention, with learning ranked as the top retention strategy. Training teams are small relative to those goals, so tools that shorten the time to build and target content get attention quickly.</p><h2>Five things AI now does in corporate learning</h2><ol><li><b>Builds content.</b> Generative tools turn a policy document, a slide deck or a subject expert's notes into a course draft, quiz questions and summaries. <a href='https://www.docebo.com/'>Docebo</a> markets AI content creation inside its learning platform, and <a href='https://360learning.com/'>360Learning</a> pitches a model where subject experts create courses with AI help and L&amp;D reviews them.</li><li><b>Recommends what to learn.</b> Platforms infer skills from job titles, completed courses and profile data, then suggest the next item. <a href='https://degreed.com/'>Degreed</a> and <a href='https://www.cornerstoneondemand.com/'>Cornerstone</a> both build skill profiles that drive these suggestions.</li><li><b>Lets people practice.</b> AI role play lets an employee rehearse a sales call, a feedback conversation or a customer complaint and get scored on it, privately and as often as needed.</li><li><b>Answers questions in the flow of work.</b> Assistants such as <a href='https://sana.ai/'>Sana</a> search company knowledge and course libraries so an employee can ask a question instead of finding the right module.</li><li><b>Reports on skills.</b> Dashboards map skills across teams and show gaps against the roles a company is hiring for, which links training to workforce planning.</li></ol><h2>How it connects to hiring</h2><p>Learning and recruiting increasingly share one skills vocabulary. When a company can see which skills it already has internally, it can choose to train for a role rather than hire for it, and it can write job requirements that match what people actually need on day one. Our explainers on <a href='/explainers/skills-based-hiring-and-ai/'>skills based hiring and AI</a> and <a href='/explainers/ai-talent-marketplace/'>AI talent marketplaces</a> cover that side, and <a href='/explainers/ai-onboarding/'>AI onboarding</a> covers the first weeks where hiring and training overlap.</p><h2>What the evidence says, and does not say</h2><p>Vendor case studies report faster course production and higher completion, but independent evidence that AI recommendations improve job performance is still thin. The LinkedIn report found that organizations it classed as career development champions were 42 percent more likely to be frontrunners in adopting generative AI, which says more about mature learning cultures than about the tools alone. Treat completion rates as activity, not impact, and pick one business measure, such as time to productivity for new hires, before you roll anything out.</p><h2>Risks a training team should manage</h2><ul><li><b>Accuracy.</b> AI drafted courses can state policies or procedures wrongly. A subject expert should approve anything on safety, compliance or legal topics.</li><li><b>Skills data quality.</b> Inferred skills are guesses. Let employees correct their profiles, and do not use AI skill scores alone for promotion or pay decisions.</li><li><b>Fairness.</b> If learning data feeds talent decisions, the same anti discrimination rules that apply to hiring apply here. Our explainer on <a href='/explainers/ai-bias-in-hiring/'>AI bias in hiring</a> covers the tests to ask for.</li><li><b>Privacy.</b> Practice sessions and chat questions can reveal a lot. Tell employees what is recorded, who sees it and how long it is kept.</li></ul><h2>A starting plan for the next quarter</h2><p>Pick one high volume program, such as new manager training or product onboarding. Use AI to draft and update it, keep an expert reviewer, add one practice exercise, and compare time to competence with the previous cohort. If the result holds, expand to the next program rather than switching on every AI feature at once.</p>",
+    "faq": [
+      {
+        "q": "What is AI in learning and development?",
+        "a": "The use of AI to create training content, recommend learning to each employee, provide practice and answers at work, and report on skills across an organization."
+      },
+      {
+        "q": "Will AI replace instructional designers?",
+        "a": "It changes the job more than it removes it. AI speeds up drafting, while designers and subject experts still decide what people need to learn, check accuracy and measure results."
+      },
+      {
+        "q": "How do you measure AI learning tools?",
+        "a": "Choose a business outcome such as time to productivity or quality scores, compare a cohort using the tool with one that did not, and treat completion rates as a secondary signal."
+      },
+      {
+        "q": "Is it safe to use AI skill scores in promotion decisions?",
+        "a": "Not on their own. Inferred skills can be wrong, and if they influence pay or promotion the same anti discrimination obligations apply as in hiring."
+      },
+      {
+        "q": "What is a good first AI project for an L&amp;D team?",
+        "a": "Rebuilding one high volume program, such as onboarding or new manager training, with AI drafting, an expert reviewer and a single practice exercise."
+      },
+      {
+        "q": "Do AI learning platforms work with an existing LMS?",
+        "a": "Many do. Recommendation and assistant tools often sit on top of an existing learning management system, while some vendors sell a full replacement platform."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/skills-based-hiring-and-ai/",
+        "label": "Skills based hiring and AI"
+      },
+      {
+        "href": "/explainers/ai-onboarding/",
+        "label": "AI onboarding"
+      },
+      {
+        "href": "/explainers/ai-in-hr/",
+        "label": "AI in HR"
+      },
+      {
+        "href": "/explainers/ai-career-coach/",
+        "label": "AI career coaches"
+      }
+    ]
   }
 ]
