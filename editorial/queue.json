@@ -538,6 +538,16 @@
    "status": "published",
    "slug": "ai-performance-review",
    "date": "2026-11-29"
+},
+{
+ "id": "rai-057",
+ "family": "ai-explainer",
+ "keyword": "ai job posting",
+ "volume": 50,
+ "noon_target": "/product/inbound-screening",
+ "status": "published",
+ "slug": "ai-job-posting",
+ "date": "2026-11-30"
 }
 ]
 }

@@ -2248,5 +2248,56 @@
         "label": "EU AI Act and recruitment"
       }
     ]
+  },
+  {
+    "slug": "ai-job-posting",
+    "title": "AI job posting: how AI writes, places and prices job ads, and what employers still have to check",
+    "seoTitle": "AI Job Posting Explained: Writing, Ads and Compliance",
+    "description": "A plain English explainer of AI job posting in 2026: AI written job ads, programmatic distribution and bidding, structured data for search, pay transparency and EEOC rules, and a workflow that keeps recruiters in charge.",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "minutes": 6,
+    "short": "AI now writes, distributes and prices job ads, but the employer still owns every word, the pay range and the applications that follow.",
+    "body": "<p>A hiring manager types three lines about a role, clicks generate, and a polished job post appears. Ten minutes later it is live on a career site, pushed to job boards and bid on by an advertising algorithm. That is AI job posting in late 2026: not one tool but a chain of them, covering how a post is written, where it is placed, how much is spent to show it and what happens to the flood of applications it attracts. This explainer walks through each link in that chain, what the law still requires of the words in a posting, and where a person needs to stay in charge.</p><h2>Three jobs AI now does in a posting</h2><ol><li><b>Writing.</b> Generative tools draft the title, summary, duties and requirements from a short brief or an old posting. Language tools such as <a href='https://www.textio.com/'>Textio</a> score the wording and suggest edits aimed at attracting a wider range of applicants. We cover drafting tools in depth in our <a href='/explainers/ai-job-description-generator/'>AI job description generator</a> explainer.</li><li><b>Distribution and bidding.</b> Programmatic platforms decide which boards and sites show a job and how much to pay per click or per applicant, adjusting in real time. <a href='https://www.joveo.com/'>Joveo</a>, for example, now markets AI job advertising, AI social advertising, a job description optimizer and a job content grader as parts of an agentic recruiting platform.</li><li><b>Discovery.</b> Search engines and AI assistants read postings as data. Google's <a href='https://developers.google.com/search/docs/appearance/structured-data/job-posting'>job posting structured data guide</a> asks for fields such as datePosted, validThrough and baseSalary, supports remote roles through a TELECOMMUTE location type and recommends its Indexing API over sitemaps so new or expired jobs are crawled sooner. Vendors now also pitch tools for jobs that do not show up when candidates ask chatbots where to apply.</li></ol><h2>What the law still requires of the text</h2><p>An AI draft is still your advertisement, and the rules that apply to it have not changed because software wrote it.</p><ul><li><b>No discriminatory preferences.</b> The EEOC's guidance on <a href='https://www.eeoc.gov/prohibited-employment-policiespractices'>prohibited employment practices</a> says a job ad may not show a preference for or discourage applicants based on protected traits, and gives examples such as asking for \"females\" or \"recent college graduates\". Models trained on old postings can reproduce exactly that kind of phrasing, which is why our explainer on <a href='/explainers/ai-bias-in-hiring/'>AI bias in hiring</a> applies to ads as well as screening.</li><li><b>Pay ranges.</b> New York State Labor Law 194-b, explained on the <a href='https://dol.ny.gov/pay-transparency'>state labor department's pay transparency page</a>, requires employers with four or more employees to include a compensation range and job description for advertised jobs, promotions and transfers. Colorado's <a href='https://cdle.colorado.gov/equal-pay-for-equal-work-act'>Equal Pay for Equal Work Act</a> goes further and requires compensation, a description of benefits and how and when to apply in every posting. A generator that leaves pay blank creates a compliance gap the moment the post goes live.</li><li><b>Accuracy.</b> If the AI invents a benefit, a remote option or a requirement you do not actually screen for, candidates will rely on it. Every claim in the post should be one a recruiter can defend.</li></ul><h2>The application flood is part of the same story</h2><p>Cheaper, faster posting has met cheaper, faster applying. Candidates use AI to tailor resumes and, increasingly, agents that apply on their behalf, so a single attractive post can draw hundreds of near identical applications within a day. Our explainer on <a href='/explainers/ai-job-applications/'>AI job applications</a> covers the candidate side. For employers, the practical response is to write sharper requirements into the post, add one or two knockout questions that matter, and screen what arrives against the same criteria every time. Tools such as <a href='https://noon.ai/product/inbound-screening'>inbound applicant screening from Noon</a> pull new applications from an ATS, rank them against the role's criteria and flag suspected fraud for a recruiter to review.</p><h2>A simple workflow that keeps people in charge</h2><ol><li>The hiring manager and recruiter agree on must haves, pay range and location before any drafting starts.</li><li>AI drafts the post; a recruiter edits for accuracy and removes coded or exclusionary language.</li><li>Someone checks the pay range, benefits and application instructions against the laws in every location the job is open to.</li><li>Structured data and the career site listing are published, and the job is closed promptly when filled so it stops attracting applicants.</li><li>Advertising spend runs on rules the team understands, with a weekly look at cost per qualified applicant rather than clicks.</li></ol><h2>What to measure</h2><p>The honest test of AI job posting is not how fast a post is written but whether more of the right people apply. Track qualified applicants per opening, the share that pass the first screen, time to first interview and cost per hire by channel. If AI cut writing time to minutes but doubled the hours recruiters spend reading unqualified applications, it moved the work rather than removing it. Our guide to <a href='/guide/how-to-evaluate-recruitment-ai/'>evaluating recruitment AI</a> has a fuller checklist.</p>",
+    "faq": [
+      {
+        "q": "What is AI job posting?",
+        "a": "Using AI to draft job ads, decide where they appear, set advertising bids and format them so search engines and AI assistants can find them. It usually involves several tools rather than one."
+      },
+      {
+        "q": "Is it legal to use AI to write job postings?",
+        "a": "Yes, but the employer is responsible for the result. The text must avoid discriminatory preferences under EEOC rules and include pay ranges where state or city laws require them."
+      },
+      {
+        "q": "Do AI written job posts get more applicants?",
+        "a": "They often get more applicants, but not always more qualified ones. Measure qualified applicants per opening and cost per hire rather than raw application counts."
+      },
+      {
+        "q": "How do I get my jobs into Google search?",
+        "a": "Add JobPosting structured data with fields such as datePosted, validThrough and baseSalary, and use Google's Indexing API so new and closed jobs are crawled quickly."
+      },
+      {
+        "q": "Should AI publish job posts without review?",
+        "a": "No. A recruiter should check accuracy, inclusive language, pay range and application instructions before anything goes live."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/ai-job-description-generator/",
+        "label": "AI job description generators"
+      },
+      {
+        "href": "/explainers/ai-job-applications/",
+        "label": "AI job applications"
+      },
+      {
+        "href": "/explainers/ai-bias-in-hiring/",
+        "label": "AI bias in hiring"
+      },
+      {
+        "href": "/explainers/ai-in-applicant-tracking-systems/",
+        "label": "AI in applicant tracking systems"
+      }
+    ]
   }
 ]
