@@ -548,6 +548,48 @@
  "status": "published",
  "slug": "ai-job-posting",
  "date": "2026-11-30"
-}
-]
+},
+  {
+   "id": "rai-058",
+   "family": "ai-explainer",
+   "keyword": "ai in learning and development",
+   "volume": 110,
+   "noon_target": null,
+   "status": "published",
+   "slug": "ai-in-learning-and-development",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "rai-059",
+   "family": "ai-explainer",
+   "keyword": "chatgpt for hr",
+   "volume": 70,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-060",
+   "family": "ai-explainer",
+   "keyword": "ai hr assistant",
+   "volume": 40,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-061",
+   "family": "ai-explainer",
+   "keyword": "ai in payroll",
+   "volume": 50,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-062",
+   "family": "ai-explainer",
+   "keyword": "ai in workforce management",
+   "volume": 20,
+   "noon_target": null,
+   "status": "queued"
+  }
+ ]
 }
