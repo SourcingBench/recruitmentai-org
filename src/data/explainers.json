@@ -2354,5 +2354,56 @@
         "label": "AI career coaches"
       }
     ]
+  },
+  {
+    "slug": "chatgpt-for-hr",
+    "title": "ChatGPT for HR: practical daily uses, privacy boundaries and where teams still need human review",
+    "seoTitle": "ChatGPT for HR Explained (2026)",
+    "description": "How HR teams use ChatGPT in 2026: safe daily uses, tasks to avoid, consumer vs business plan data rules, legal checkpoints and a 30-day rollout checklist.",
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "minutes": 6,
+    "short": "ChatGPT is useful for HR drafting, summarizing and practice conversations, but it should not make or rank employment decisions or see identifiable employee records on consumer accounts. Use a business-grade workspace, set clear rules and keep a human accountable for every decision.",
+    "body": "<p>Most HR teams are already using ChatGPT for job descriptions, policy drafts, and manager talking points, often months before the company publishes an AI policy. That is not a reason to panic. It is a reason to decide, in writing, which tasks are fine, which data stays out, and where a person must sign off. This explainer covers all three. For the wider picture, see our guide to <a href='/explainers/ai-in-hr/'>AI in HR</a>.</p><h2>Where ChatGPT helps HR the most</h2><p>The best uses share two traits: the output is a draft a human will edit, and the input contains little or no personal data.</p><ul><li><b>Rewriting job descriptions.</b> Paste a rough posting and ask for plain language, shorter requirement lists, and removal of jargon or coded phrasing. Then check that the duties and pay information are accurate. Dedicated <a href='/explainers/ai-job-posting/'>AI job posting tools</a> add features like inclusive-language scoring and pay transparency checks.</li><li><b>Drafting interview rubrics.</b> Give it a competency list and ask for behavioral questions plus what strong, average and weak answers look like. Structured rubrics make interviews more consistent.</li><li><b>Summarizing anonymized survey comments.</b> Strip names, teams and other identifying details first, then ask for themes, frequency and representative quotes. Spot-check the summary against the raw comments.</li><li><b>Policy memos and onboarding checklists.</b> First drafts of remote work memos, holiday schedules or a new hire's first-week checklist take minutes instead of hours.</li><li><b>Role-playing hard conversations.</b> Managers can practice delivering difficult feedback or a performance concern with ChatGPT playing the employee, using a fictional scenario rather than real details.</li></ul><h2>Uses to avoid or heavily guard</h2><ul><li><b>Screening or ranking resumes with personal data on consumer plans.</b> This exposes candidate data and can turn a chat window into an unaudited decision tool.</li><li><b>Deciding promotions or terminations.</b> ChatGPT can help organize your own notes, but the decision and its reasoning must come from accountable people. Our explainer on <a href='/explainers/ai-performance-review/'>AI in performance reviews</a> covers where the line sits.</li><li><b>Legal or compliance determinations.</b> Questions about FMLA eligibility, ADA accommodations or state leave laws need counsel or a qualified specialist. ChatGPT can explain general concepts, but it can be wrong, out of date, or miss a state rule.</li><li><b>Identifiable medical or disciplinary records.</b> Never paste these into a consumer chat session. Even on business plans, ask whether the task truly needs the identifying details.</li></ul><h2>Consumer vs Business and Enterprise plans</h2><p>The plan your team uses changes the privacy picture. OpenAI states that its business offerings (ChatGPT Business, formerly Team, and ChatGPT Enterprise) do not use workspace data to train its models by default. These plans also offer admin controls, and Enterprise adds features such as SSO and centralized user management, so IT can manage access and offboard users.</p><p>Consumer accounts (Free, Plus and Pro) work differently. Conversations may be used to improve models unless the user changes their data controls, and there is no central admin view of who is using the tool or what they paste into it. If HR staff use personal accounts for work, the company has no governance over that data. Check OpenAI's current terms before rollout, since plan names and settings change.</p><h2>Legal and compliance checkpoints</h2><ul><li><b>US federal law and disparate impact.</b> Title VII applies to employment decisions whether a person or a tool makes them. The EEOC's 2023 technical assistance explained that employers can be liable if an AI selection tool produces adverse impact on a protected group. Federal agency guidance has shifted since 2025, but the underlying law has not changed.</li><li><b>NYC Local Law 144.</b> Employers using an automated employment decision tool for candidates or employees in New York City must have an independent bias audit completed within one year before use, publish a summary of the results, and give notice to candidates. Enforcement began in July 2023.</li><li><b>EU AI Act.</b> AI systems used for recruitment, candidate filtering, and decisions about promotion, termination or task allocation are classified as high-risk. The Act scheduled these obligations to apply from August 2, 2026, covering risk management, human oversight, logging and transparency. EU lawmakers have discussed timeline adjustments, so confirm current status with counsel.</li></ul><p>Drafting a job ad usually falls outside these rules. Using ChatGPT to score or filter candidates may fall inside them.</p><h2>Quick comparison: five common HR tasks</h2><table><thead><tr><th>Task</th><th>Fit for ChatGPT</th><th>Data Risk</th><th>Required Human Check</th></tr></thead><tbody><tr><td>Job description rewrite</td><td>Strong</td><td>Low</td><td>Verify duties, pay range and requirements</td></tr><tr><td>Interview rubric draft</td><td>Strong</td><td>Low</td><td>Confirm questions are job-related and consistent</td></tr><tr><td>Survey comment summary</td><td>Good if anonymized</td><td>Medium</td><td>Spot-check themes against raw comments</td></tr><tr><td>Leave or accommodation question</td><td>Background only</td><td>High</td><td>Counsel or specialist review before any answer</td></tr><tr><td>Resume ranking</td><td>Poor on consumer plans</td><td>High</td><td>Bias audit, legal review, human decision</td></tr></tbody></table><h2>A 30-day rollout checklist for HR leaders</h2><ol><li><b>Days 1 to 5: Find current use.</b> Ask the team, without blame, what they already use ChatGPT for and which accounts they use.</li><li><b>Days 6 to 10: Pick the plan.</b> Work with IT to move HR onto a business or enterprise workspace. Turn off personal-account use for work tasks.</li><li><b>Days 11 to 15: Write a one-page policy.</b> List approved tasks, banned data types (medical, disciplinary, Social Security numbers, compensation tied to names), and tasks that need sign-off.</li><li><b>Days 16 to 20: Map legal exposure.</b> With counsel, check whether any planned use touches hiring or promotion decisions in New York City, the EU, or other regulated areas.</li><li><b>Days 21 to 25: Train and template.</b> Run a short session with good prompts for job descriptions, rubrics and memos. Share an anonymization checklist.</li><li><b>Days 26 to 30: Review and adjust.</b> Collect examples of output that needed heavy edits, update the policy, and set a quarterly review date.</li></ol><p>The short version: let ChatGPT write first drafts, keep personal data out of consumer tools, and keep people accountable for every decision that affects someone's job.</p>",
+    "faq": [
+      {
+        "q": "Is it safe for HR to use ChatGPT?",
+        "a": "Yes, for drafting and summarizing tasks that use little or no personal data. Use a business or enterprise workspace, keep identifiable employee records out, and have a person review every output."
+      },
+      {
+        "q": "Does ChatGPT train on our HR data?",
+        "a": "OpenAI states that ChatGPT Business and Enterprise workspaces do not use workspace data for training by default. Consumer accounts may use conversations unless the user changes data controls, so check current settings."
+      },
+      {
+        "q": "Can we use ChatGPT to screen resumes?",
+        "a": "Avoid it on consumer plans. Any tool that scores or filters candidates can trigger disparate impact liability, NYC Local Law 144 audit rules, and EU AI Act high-risk obligations."
+      },
+      {
+        "q": "Can ChatGPT answer FMLA or ADA questions?",
+        "a": "It can explain general concepts, but it can be wrong or miss state rules. Any decision about a specific employee's leave or accommodation needs counsel or a qualified specialist."
+      },
+      {
+        "q": "What should an HR AI policy include?",
+        "a": "Approved tasks, banned data types, the approved plan or workspace, tasks needing sign-off, a named owner, and a regular review date."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/ai-in-hr/",
+        "label": "AI in HR"
+      },
+      {
+        "href": "/explainers/ai-job-posting/",
+        "label": "AI job posting"
+      },
+      {
+        "href": "/explainers/ai-performance-review/",
+        "label": "AI performance reviews"
+      },
+      {
+        "href": "/explainers/agentic-ai-in-hr/",
+        "label": "Agentic AI in HR"
+      }
+    ]
   }
 ]
