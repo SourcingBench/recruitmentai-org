@@ -595,7 +595,9 @@
    "keyword": "ai in workforce management",
    "volume": 20,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "ai-in-workforce-management",
+   "date": "2026-12-02"
   }
  ]
 }
