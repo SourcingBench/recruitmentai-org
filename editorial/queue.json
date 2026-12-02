@@ -575,7 +575,9 @@
    "keyword": "ai hr assistant",
    "volume": 40,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "ai-hr-assistant",
+   "date": "2026-12-02"
   },
   {
    "id": "rai-061",
