@@ -598,6 +598,16 @@
    "status": "published",
    "slug": "ai-in-workforce-management",
    "date": "2026-12-02"
+  },
+  {
+   "id": "rai-063",
+   "family": "ai-explainer",
+   "keyword": "claude for hr",
+   "volume": 260,
+   "noon_target": "/product/ai-outreach",
+   "status": "published",
+   "slug": "claude-for-hr",
+   "date": "2026-12-03"
   }
  ]
 }
