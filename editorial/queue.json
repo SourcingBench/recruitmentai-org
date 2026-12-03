@@ -608,6 +608,16 @@
    "status": "published",
    "slug": "claude-for-hr",
    "date": "2026-12-03"
+  },
+  {
+   "id": "rai-064",
+   "family": "ai-explainer",
+   "keyword": "will ai replace hr",
+   "volume": 170,
+   "noon_target": "/blog/articles/16-ai-for-hr-talent-teams-playbook",
+   "status": "published",
+   "slug": "will-ai-replace-hr",
+   "date": "2026-12-03"
   }
  ]
 }
