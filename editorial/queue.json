@@ -618,6 +618,64 @@
    "status": "published",
    "slug": "will-ai-replace-hr",
    "date": "2026-12-03"
+  },
+  {
+   "id": "rai-065",
+   "family": "ai-explainer",
+   "keyword": "copilot for hr",
+   "volume": 30,
+   "noon_target": null,
+   "status": "published",
+   "slug": "copilot-for-hr",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "rai-066",
+   "family": "ai-explainer",
+   "keyword": "ai resume screening",
+   "volume": 320,
+   "noon_target": "/product/inbound-screening",
+   "status": "queued"
+  },
+  {
+   "id": "rai-067",
+   "family": "ai-explainer",
+   "keyword": "how to use ai in recruiting",
+   "volume": 90,
+   "noon_target": "/product/ai-sourcer",
+   "status": "queued"
+  },
+  {
+   "id": "rai-068",
+   "family": "ai-explainer",
+   "keyword": "ai in hiring process",
+   "volume": 90,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-069",
+   "family": "ai-explainer",
+   "keyword": "ai hiring discrimination",
+   "volume": 50,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-070",
+   "family": "ai-explainer",
+   "keyword": "gemini for hr",
+   "volume": 10,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "rai-071",
+   "family": "ai-explainer",
+   "keyword": "ai hr chatbot",
+   "volume": 10,
+   "noon_target": null,
+   "status": "queued"
   }
  ]
 }
