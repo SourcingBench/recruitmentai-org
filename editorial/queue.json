@@ -667,7 +667,7 @@
    "keyword": "gemini for hr",
    "volume": 10,
    "noon_target": null,
-   "status": "queued"
+   "status": "published", "slug": "gemini-for-hr", "date": "2026-12-04"
   },
   {
    "id": "rai-071",
