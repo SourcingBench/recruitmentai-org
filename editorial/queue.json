@@ -676,6 +676,14 @@
    "volume": 10,
    "noon_target": null,
    "status": "queued"
+  },
+  {
+   "id": "rai-072",
+   "family": "ai-explainer",
+   "keyword": "ai employee monitoring",
+   "volume": 30,
+   "noon_target": null,
+   "status": "published", "slug": "ai-employee-monitoring", "date": "2026-12-05"
   }
  ]
 }
