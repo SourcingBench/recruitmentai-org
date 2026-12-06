@@ -692,6 +692,7 @@
    "volume": 10,
    "noon_target": null,
    "status": "published", "slug": "ai-succession-planning", "date": "2026-12-05"
-  }
- ]
+  },
+  {"id": "rai-074", "family": "ai-explainer", "keyword": "ai in employee engagement", "volume": 30, "noon_target": "/blog/articles/16-ai-for-hr-talent-teams-playbook", "status": "published", "slug": "ai-in-employee-engagement", "date": "2026-12-06"}
+]
 }
