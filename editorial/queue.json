@@ -696,6 +696,7 @@
    "status": "published", "slug": "ai-succession-planning", "date": "2026-12-05"
   },
   {"id": "rai-074", "family": "ai-explainer", "keyword": "ai in employee engagement", "volume": 30, "noon_target": "/blog/articles/16-ai-for-hr-talent-teams-playbook", "status": "published", "slug": "ai-in-employee-engagement", "date": "2026-12-06"},
-  {"id": "rai-075", "family": "ai-explainer", "keyword": "ai in talent management", "volume": 20, "noon_target": "/blog/articles/29-talent-management-metrics", "status": "published", "slug": "ai-in-talent-management", "date": "2026-12-06"}
+  {"id": "rai-075", "family": "ai-explainer", "keyword": "ai in talent management", "volume": 20, "noon_target": "/blog/articles/29-talent-management-metrics", "status": "published", "slug": "ai-in-talent-management", "date": "2026-12-06"},
+  {"id": "rai-076", "family": "ai-explainer", "keyword": "ai upskilling", "volume": 210, "noon_target": "/blog/articles/19-future-of-recruiting-predictions-2027", "status": "published", "slug": "ai-upskilling", "date": "2026-12-07"}
 ]
 }
