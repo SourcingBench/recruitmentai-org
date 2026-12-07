@@ -97,7 +97,9 @@
    "keyword": "ai for talent acquisition",
    "volume": 320,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "ai-for-talent-acquisition",
+   "date": "2026-12-07"
   },
   {
    "id": "rai-011",
