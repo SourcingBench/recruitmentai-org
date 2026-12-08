@@ -2996,5 +2996,60 @@
         "label": "AI for Talent Acquisition"
       }
     ]
+  },
+  {
+    "slug": "how-to-use-ai-in-recruiting",
+    "title": "How to Use AI in Recruiting",
+    "seoTitle": "How to Use AI in Recruiting: A Practical 2026 Workflow Guide",
+    "description": "A plain-English guide to using AI across the recruiting funnel in 2026: sourcing, email and SMS outreach, screening, scheduling, human checkpoints and compliance rules.",
+    "date": "2026-12-08",
+    "updated": "2026-12-08",
+    "minutes": 7,
+    "short": "<b>Using AI in recruiting</b> works best when you assign software the repetitive, high-volume tasks, such as drafting intake briefs, building candidate shortlists, personalizing email and SMS outreach, routing inbound resumes and coordinating interview calendars, while keeping humans firmly in charge of calibration, live interviews and final hiring decisions. In 2026, most talent teams are no longer asking whether to adopt AI, but which stage to automate first without breaking candidate trust or employment compliance.",
+    "body": "<p>Seven of the top ten AI use cases in HR sit inside recruiting, according to SHRM's <a href='https://www.shrm.org/executive-network/insights/real-impact-of-ai-hr-march-2026-en-insights-forum-recap' target='_blank' rel='noopener'>2026 State of AI in HR research preview</a> covering more than 1,900 HR professionals. Separate LinkedIn data <a href='https://www.hrdive.com/news/recruiters-increasing-their-ai-usage-as-pressure-to-hire-intensifies/809051/' target='_blank' rel='noopener'>reported by HR Dive in January 2026</a> found that 93% of talent acquisition professionals planned to increase their AI usage this year as U.S. applications per open role doubled since spring 2022. Yet SHRM also noted that adoption remains uneven: 60% of extra-large organizations use AI in HR compared with roughly one in three small employers. This explainer breaks down how to put AI to work at each stage of a real recruiting process, where human judgment must stay in the loop and how to avoid the compliance traps that stall rollouts.</p><h2>Start with one bottleneck, not the whole funnel</h2><p>Teams that buy four AI point tools at once usually see low adoption and messy ATS data. Instead, measure where recruiters actually lose hours each week. High-volume hourly employers tend to drown in unreviewed inbound applications and interview rescheduling. Technical and specialist teams usually stall at outbound sourcing and first-touch personalization. Pick the single stage costing the most recruiter time, set a baseline metric (hours to first shortlist, reply rate or time to schedule), and run a 30-day pilot on two or three active requisitions before expanding. For a broader view of how AI reshapes TA team structure, read our explainer on <a href='/explainers/ai-for-talent-acquisition/'>AI for talent acquisition</a>.</p><h2>Five recruiting stages where AI delivers reliable gains</h2><p><strong>1. Intake notes and job descriptions.</strong> Record or summarize the hiring manager intake call, then use an LLM to turn raw notes into a plain-language job post, a structured interview rubric and three knockout screening questions. Have the hiring manager edit out inflated degree or years-of-experience requirements before publishing.</p><p><strong>2. Outbound sourcing and personalized outreach.</strong> For hard-to-fill roles where inbound volume is thin, <a href='https://www.noon.ai/product/ai-sourcer' target='_blank' rel='noopener'>autonomous candidate sourcing tools</a> can search across public profiles, surface non-obvious matches based on skills and trajectory, and draft tailored email and SMS follow-ups. Recruiters still calibrate the first 15 to 20 profiles so the model learns what a true fit looks like for that team.</p><p><strong>3. Inbound resume triage.</strong> When a single posting draws 400 applicants in 48 hours, AI screening tools can parse resumes against explicit must-have criteria (active licensure, work authorization, required tooling) and group candidates for fast human review. Never let a black-box score auto-reject qualified applicants without human audit; see our deep dive on <a href='/explainers/ats-resume-and-ai-screening/'>ATS resume and AI screening</a>.</p><p><strong>4. Interview scheduling and note-taking.</strong> Automated schedulers eliminate back-and-forth calendar emails for panel loops, while transcription tools capture structured interview summaries so interviewers stay focused on the conversation. Always disclose recording tools to candidates in advance and let them opt out; our guide to <a href='/explainers/ai-note-takers-for-interviews/'>AI note-takers for interviews</a> covers consent norms.</p><p><strong>5. Rediscovery inside your existing ATS.</strong> Silver-medalist candidates who reached final rounds six months ago are often your fastest hires. AI search layered over your ATS surfaces past applicants whose updated skills match new openings before you spend budget on fresh job ads.</p><h2>Division of labor: AI task vs human checkpoint</h2><table><thead><tr><th>Recruiting stage</th><th>What AI handles well</th><th>Human checkpoint required</th></tr></thead><tbody><tr><td>Intake and JD drafting</td><td>Summarizing calls, drafting rubrics and plain-language posts</td><td>Hiring manager validates must-have vs nice-to-have skills</td></tr><tr><td>Outbound sourcing</td><td>Profile discovery, skill matching, drafting email and SMS sequences</td><td>Recruiter calibrates initial batch and reviews tone</td></tr><tr><td>Inbound screening</td><td>Parsing resumes, flagging explicit requirements, grouping tiers</td><td>Recruiter reviews borderline profiles and approves rejections</td></tr><tr><td>Scheduling and notes</td><td>Calendar coordination, reminders, structured call summaries</td><td>Interviewer checks summary accuracy and scores rubric</td></tr><tr><td>Offer and closing</td><td>Comp band summaries and offer-letter templates</td><td>Recruiter and manager lead negotiation and candidate Q&amp;A</td></tr></tbody></table><h2>Governance and compliance basics in 2026</h2><p>Whenever software influences who advances or gets screened out, employment law applies. Under New York City Local Law 144, employers using automated employment decision tools must complete an annual independent bias audit and publish notices to candidates, and state-level frameworks such as the Colorado AI Act add documentation and impact-assessment duties for high-risk hiring systems. Before turning on any automated ranking feature, ask the vendor what data the model uses, whether it supports adverse-impact testing and how candidate data is retained. Review our explainer on <a href='/explainers/ai-bias-in-hiring/'>AI bias in hiring</a> and <a href='/explainers/skills-based-hiring-and-ai/'>skills-based hiring and AI</a> before finalizing your internal policy.</p><h2>Three rollout mistakes that stall adoption</h2><ul><li><strong>Automating a broken rubric.</strong> If hiring managers cannot agree on what a strong candidate looks like, AI will only produce faster noise.</li><li><strong>Sending generic AI outreach.</strong> Candidates spot boilerplate immediately. Keep automated email and SMS messages short, specific to the candidate's actual work and transparent about compensation and role scope.</li><li><strong>Skipping recruiter training.</strong> Buying licenses without teaching recruiters how to write crisp calibration prompts, audit outputs and log feedback in the ATS leaves seats unused after week two.</li></ul>",
+    "faq": [
+      {
+        "q": "Where should a small recruiting team start with AI?",
+        "a": "Start with the single bottleneck eating the most weekly hours, usually job description and rubric drafting, interview scheduling or inbound resume triage. Measure baseline time spent on two open roles before rolling out a tool across the whole team."
+      },
+      {
+        "q": "Can AI make final hiring decisions?",
+        "a": "No. Even when AI ranks resumes or summarizes interviews, humans should own final shortlists, rejection approvals and hiring decisions to preserve candidate experience and reduce legal and bias risks."
+      },
+      {
+        "q": "Should we tell candidates when we use AI in recruiting?",
+        "a": "Yes. Clear notice is required by laws such as NYC Local Law 144 for automated decision tools and is expected practice for AI interview note-takers and screening chatbots. Providing an easy opt-out or human accommodation builds trust."
+      },
+      {
+        "q": "How does AI help with passive candidate sourcing?",
+        "a": "AI sourcing tools scan beyond exact job-title matches to identify candidates with adjacent skills and career progression, then draft personalized email and SMS outreach so recruiters spend more time talking with interested finalists."
+      },
+      {
+        "q": "How do you measure ROI from recruiting AI?",
+        "a": "Track concrete funnel changes against a pre-rollout baseline: hours to first qualified shortlist, positive reply rate on outbound messages, pass-through rate from recruiter screen to hiring manager interview, and time to schedule."
+      },
+      {
+        "q": "Does using AI in recruiting violate equal employment opportunity rules?",
+        "a": "Not by itself, but employers remain legally responsible if a vendor's model creates disparate impact against protected groups. Audit selection rates regularly, avoid opaque scoring factors and keep structured human review in place."
+      }
+    ],
+    "related": [
+      {
+        "href": "/explainers/ai-for-talent-acquisition/",
+        "label": "AI for Talent Acquisition"
+      },
+      {
+        "href": "/explainers/ats-resume-and-ai-screening/",
+        "label": "ATS Resume and AI Screening"
+      },
+      {
+        "href": "/explainers/ai-bias-in-hiring/",
+        "label": "AI Bias in Hiring"
+      },
+      {
+        "href": "/explainers/ai-note-takers-for-interviews/",
+        "label": "AI Note-Takers for Interviews"
+      }
+    ]
   }
 ]
