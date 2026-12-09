@@ -681,7 +681,9 @@
    "keyword": "ai hr chatbot",
    "volume": 10,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "ai-hr-chatbot",
+   "date": "2026-12-09"
   },
   {
    "id": "rai-072",
