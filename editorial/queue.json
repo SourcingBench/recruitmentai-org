@@ -663,7 +663,9 @@
    "keyword": "ai hiring discrimination",
    "volume": 50,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "ai-hiring-discrimination",
+   "date": "2026-12-09"
   },
   {
    "id": "rai-070",
