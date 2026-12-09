@@ -3094,5 +3094,48 @@
         "label": "Colorado AI Act and Hiring"
       }
     ]
-  }
+  },
+{
+  "slug": "ai-hiring-discrimination",
+  "title": "AI Hiring Discrimination",
+  "seoTitle": "AI Hiring Discrimination: Causes, Liability and 2026 Rules",
+  "description": "How AI hiring tools create unlawful bias, why employers stay liable under Title VII, what NYC, Colorado and Illinois require in 2026, and how to audit vendors.",
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "minutes": 6,
+  "short": "<b>AI hiring discrimination</b> occurs when automated sourcing, resume scoring, assessment or ad-delivery software screens out qualified applicants along protected traits such as age, sex, race or disability, even when no one programmed the tool to do so.",
+  "body": "<p>When an automated resume screener quietly filters out older applicants or candidates with caregiving gaps, who is legally responsible: the software vendor or the employer that bought it? Under federal civil rights law, the employer remains directly on the hook for any selection tool it deploys, whether the screening logic runs inside a custom spreadsheet or a third-party machine learning model. This explainer breaks down the concrete mechanisms that cause AI hiring discrimination, how US employment law evaluates disparate impact, which state and city rules apply in 2026, and the practical audit steps talent teams use to catch bias before deploying a tool.</p><h2>How automated hiring tools produce discrimination</h2><p>Most discriminatory outcomes in recruiting software are not caused by a developer feeding race, gender or age into a model. They happen through four everyday technical patterns:</p><ul><li><strong>Biased historical labels.</strong> A model trained on ten years of past hires or high-performer ratings learns who the company historically hired and promoted, not who can actually do the job. If past engineering hires skewed heavily male or came from three universities, the model rewards profiles that resemble that history.</li><li><strong>Proxy variables.</strong> Removing protected fields from a resume does not stop a model from inferring them. Graduation years signal age, zip codes correlate with race and income, career gaps correlate with caregiving or medical leave, and club names or colleges correlate with sex and ethnicity.</li><li><strong>Uneven evaluation of speech, video and text.</strong> Automated video or voice screeners can penalize regional accents, speech impairments, neurodivergent eye contact or lower-quality home microphones, creating barriers for candidates with disabilities.</li><li><strong>Skewed job-ad delivery.</strong> Ad algorithms optimize for click cost and past engagement, which can steer technical or executive listings disproportionately toward one demographic group before candidates even see the opening.</li></ul><p>For a closer look at how screening models parse applications, see our explainer on <a href='/explainers/ats-resume-and-ai-screening/'>ATS resume and AI screening</a>.</p><h2>Employer liability and the four-fifths rule</h2><p>In the United States, Title VII of the Civil Rights Act, the Age Discrimination in Employment Act (ADEA) and the Americans with Disabilities Act (ADA) apply to automated hiring tools just as they apply to written tests or structured interviews. The EEOC's <a href='https://www.eeoc.gov/laws/guidance/employment-tests-and-selection-procedures' target='_blank' rel='noopener'>guidance on employment tests and selection procedures</a> explains that a neutral-looking selection step is unlawful if it creates a disparate impact on a protected group and is not job-related and consistent with business necessity.</p><p>Regulators and auditors commonly start with the <strong>four-fifths (80%) rule</strong> from the Uniform Guidelines on Employee Selection Procedures: if the selection rate for one demographic group is less than 80% of the rate for the highest-selected group, the tool flags for potential adverse impact. Passing the four-fifths threshold is a starting check rather than a blanket safe harbor, and employers cannot outsource compliance by pointing to a vendor's marketing claims.</p><h2>Active US and global rules in 2026</h2><p>Beyond federal anti-discrimination statutes, several dedicated AI hiring laws shape how employers buy and operate recruiting software in 2026:</p><ul><li><strong>New York City Local Law 144.</strong> Administered by the Department of Consumer and Worker Protection (<a href='https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page' target='_blank' rel='noopener'>NYC DCWP AEDT rules</a>), the law requires an annual independent bias audit, a public summary of audit results, and advance notice to NYC candidates before using an automated employment decision tool that substantially assists or replaces discretionary hiring decisions.</li><li><strong>Colorado AI Act (SB24-205).</strong> <a href='https://leg.colorado.gov/bills/sb24-205' target='_blank' rel='noopener'>Colorado's SB24-205</a> classifies employment decision systems as high-risk AI and establishes duties of reasonable care, impact assessments, consumer notices and appeal rights for consequential decisions. See our dedicated breakdown of the <a href='/explainers/colorado-ai-act-and-hiring/'>Colorado AI Act and hiring</a> for timeline and scope details.</li><li><strong>Illinois Human Rights Act AI amendments.</strong> Effective January 1, 2026, Illinois explicitly prohibits employers from using AI in recruitment, hiring or promotion in ways that subject employees or applicants to discrimination, bars using zip codes as a proxy for protected classes, and requires notice when AI is used in hiring decisions.</li><li><strong>EU AI Act.</strong> For multinational employers hiring in Europe, recruiting and candidate-evaluation systems sit in the high-risk tier under the <a href='/explainers/eu-ai-act-and-recruitment/'>EU AI Act and recruitment</a> framework, bringing documentation, human-oversight and risk-management obligations.</li></ul><h2>Practical steps to test and govern recruiting AI</h2><p>Talent and legal teams do not need to ban automation to manage discrimination risk. Grounding procurement and monitoring in a structured standard such as the <a href='https://www.nist.gov/itl/ai-risk-management-framework' target='_blank' rel='noopener'>NIST AI Risk Management Framework</a> keeps oversight repeatable:</p><ol><li><strong>Map every decision point.</strong> Inventory where software ranks, filters, scores or routes applicants, and separate low-risk productivity helpers (such as calendar scheduling) from high-risk selection tools.</li><li><strong>Demand validation evidence before buying.</strong> Ask vendors what features their scoring model reads, whether they have completed independent adverse-impact testing, and how they provide ADA accommodations or human alternatives on request.</li><li><strong>Test on your own applicant funnel.</strong> Vendor-wide audits do not guarantee fairness on your specific roles. Track pass-through rates by stage and review whether automated filters reject qualified candidates who lack conventional keywords.</li><li><strong>Keep a meaningful human checkpoint.</strong> Avoid fully automated rejections on subjective criteria. Pair automated shortlisting with structured, job-related rubrics and clear escalation paths, as outlined in our guide on <a href='/explainers/how-to-use-ai-in-recruiting/'>how to use AI in recruiting</a>.</li></ol>",
+  "faq": [
+    {
+      "q": "Can an employer blame the software vendor if an AI recruiting tool discriminates?",
+      "a": "No. Under Title VII, the ADA and the ADEA, the employer that uses a selection tool is legally responsible for unlawful disparate impact or failure to provide reasonable accommodations, even if a third-party vendor built and maintains the algorithm."
+    },
+    {
+      "q": "Does removing race, sex and age from resumes prevent AI hiring discrimination?",
+      "a": "Not by itself. Machine learning models frequently pick up proxy signals such as graduation dates, zip codes, employment gaps, school names or extracurricular groups that correlate closely with protected traits."
+    },
+    {
+      "q": "What should an employer ask a recruiting AI vendor before signing a contract?",
+      "a": "Ask for the exact inputs used to score or rank candidates, copies of recent independent bias audit reports, documentation of ADA accommodation workflows, and contractual notice if the vendor retrains or materially changes the scoring model."
+    }
+  ],
+  "related": [
+    {
+      "href": "/explainers/ats-resume-and-ai-screening/",
+      "label": "ATS Resume and AI Screening"
+    },
+    {
+      "href": "/explainers/colorado-ai-act-and-hiring/",
+      "label": "Colorado AI Act and Hiring"
+    },
+    {
+      "href": "/explainers/eu-ai-act-and-recruitment/",
+      "label": "EU AI Act and Recruitment"
+    },
+    {
+      "href": "/explainers/how-to-use-ai-in-recruiting/",
+      "label": "How to Use AI in Recruiting"
+    }
+  ]
+}
 ]
